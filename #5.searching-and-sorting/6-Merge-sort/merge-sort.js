@@ -55,3 +55,10 @@ function mergeSort(arr){
 }
 
 console.log(mergeSort([5,4,3,2,0,1]));
+
+/**
+ * Time complexty : O(n) + O(log^n) = O(nlog^n)
+ * 
+ * Space complexity : O(n)
+ * 
+ */
